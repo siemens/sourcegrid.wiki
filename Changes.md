@@ -8,3 +8,5 @@
 * Selectable readonly cells
 * Introduced a disabled cell mode
 * Fixed bugs in clipboard, spanning etc
+Refer [Major Changes](https://github.com/siemens/sourcegrid/blob/master/CHANGELOG.md)
+Refer [SourceGrid_Changes](https://github.com/siemens/sourcegrid/blob/master/Doc/SourceGrid_Changes.docx) for detailed information.
