@@ -1,4 +1,4 @@
-# Changes:
+
 * Enhancement: Smooth horizontal and vertical scrolling
 * Enhanced Freeze panes(FixedRow and FixedColumn) and made it independent of Header row\column count
 * Introduced a boundary(defined by user) to stop autoscrolling
